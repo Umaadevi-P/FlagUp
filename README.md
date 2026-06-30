@@ -1,5 +1,7 @@
 # FlagUp - Decentralized Civic Issue Portal
 
+[Try it out](https://vercel.com/umaadevi-ps-projects/flag-up/CSC9MCgP3cwmRrGGNQBgWqT78cFj)
+
 FlagUp is a modernized, mobile-friendly civic engagement portal designed to help citizens report and track municipal issues (such as potholes, water leakage, garbage dumping, and broken streetlights) in their neighborhoods. The application leverages Google's **Gemini** models to automatically classify reported concerns, route them to appropriate municipal cells, suggest severity levels, and flag duplicate reports in real-time.
 
 ---
