@@ -395,3 +395,10 @@ app.get("/api/health", (req, res) => {
 app.listen(PORT, "0.0.0.0", () => {
   console.log(`Independent Express API server running on port ${PORT}`);
 });
+
+app.get("/", (req, res) => {
+  res.json({
+    status: "FlagUp Backend Running 🚀",
+    message: "API is live and working"
+  });
+});
