@@ -30,7 +30,7 @@ export async function analyzeIssueWithGemini(
   const timeoutId = setTimeout(() => controller.abort(), 35000); // 35-second timeout to allow backend model fallsbacks to complete
 
   try {
-    const response = await fetch("/api/gemini/analyze", {
+    const response = await fetch(`${API_URL}/api/gemini/analyze`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ image, text, location }),
@@ -66,7 +66,7 @@ export async function checkDuplicateWithGemini(
   const timeoutId = setTimeout(() => controller.abort(), 25000); // 25-second timeout to allow backend fallbacks to complete
 
   try {
-    const response = await fetch("/api/gemini/check-duplicate", {
+    const response = await fetch(`${API_URL}/api/gemini/check-duplicate`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ newIssue, recentIssues }),
@@ -181,3 +181,5 @@ function simulateLocalDuplicateCheck(
     reason: "No matching reports found with similar category and location."
   };
 }
+
+const API_URL = import.meta.env.VITE_API_URL;
